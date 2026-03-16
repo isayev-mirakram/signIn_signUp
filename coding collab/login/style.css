@@ -36,13 +36,13 @@
   border: 1px solid #ccc;
 }
 
-.password-row {
+.password {
   display: flex;
   justify-content: space-between;
   font-size: 14px;
 }
 
-.password-row a {
+.password a {
   color: #4f46e5;
   text-decoration: none;
 }
@@ -68,20 +68,20 @@
   cursor: pointer;
 }
 
-.divider {
+.or {
   display: flex;
   align-items: center;
   gap: 10px;
   margin-top: 10px;
 }
 
-.divider span {
+.or span {
   flex: 1;
   height: 1px;
   background: #ddd;
 }
 
-.divider p {
+.or p {
   font-size: 14px;
   color: gray;
 }
